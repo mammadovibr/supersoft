@@ -1,0 +1,19 @@
+{
+  "name": "StoryLife Builder iPad",
+  "short_name": "StoryLife",
+  "description": "Offline iPad version of StoryLife Builder.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#38534a",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
